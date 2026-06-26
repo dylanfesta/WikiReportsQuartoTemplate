@@ -1,0 +1,39 @@
+---
+title: "Example progress report, Friday 2026-06-26"
+author: "Dylan Festa"
+lightbox: true
+categories:
+  - report
+---
+
+*Summary of progress for the week ending Friday, June 26, 2026.*
+
+[Back to home](../index.qmd)
+
+## Highlights
+
+- Sketched the structure for a reusable report wiki.
+- Added a place for weekly progress notes.
+- Collected a few placeholder observations for future analysis.
+
+## Notes
+
+::: {.callout-note}
+This is an example callout. Replace it with a short note about a useful result, decision, or open question.
+:::
+
+The main result this week is mostly organizational: the report template now has a predictable place for progress reports, attachments, and project notes.
+
+## Tiny Example Table
+
+| Area | Status | Next step |
+| --- | --- | --- |
+| Data | Draft | Add real dataset notes |
+| Figures | Placeholder | Attach example plots |
+| Writing | Started | Summarize results |
+
+## Next Week
+
+- Replace placeholder text with project-specific updates.
+- Link relevant attachments or embedded HTML outputs.
+- Write one concise takeaway at the top of the report.

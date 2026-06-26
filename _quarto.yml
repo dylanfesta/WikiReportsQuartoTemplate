@@ -1,0 +1,27 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - ./*.qmd
+    - ProgressReports/*.qmd
+  resources:
+    - Attachments/*
+
+website:
+  title: "Quarto Report Template"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+format:
+  html:
+    theme:
+      - darkly
+      - brand
+    css: styles.css
+    toc: true
+    toc-depth: 5
+    toc-title: Contents
+
+

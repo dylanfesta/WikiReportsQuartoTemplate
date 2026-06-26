@@ -1,0 +1,61 @@
+---
+title: "Quarto Report Template"
+author: "Dylan Festa"
+lightbox: true
+---
+
+This is a Quarto wiki/website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+Here are some example of Markdown formatting:
+
+- **This is bold text**
+- *This is italic text*
+- [This is a web link](https://google.com)
+- This is a blockquote:
+
+> This is a blockquote
+
+::: {.callout-note}
+Note that there are five types of callouts, including:
+`note`, `warning`, `important`, `tip`, and `caution`.
+:::
+
+::: {.callout-tip}
+## Tip with Title
+
+This is an example of a callout with a title.
+:::
+
+::: {.callout-warning title="Warning with Title"}
+This is also a callout with a title, but defined in a different way.
+:::
+
+::: {.callout-caution collapse="true"}
+## Expand To Learn About Collapse
+
+This is an example of a 'folded' caution callout that can be expanded by the user. You can use `collapse="true"` to collapse it by default or `collapse="false"` to make a collapsible callout that is expanded by default.
+:::
+
+## Example Equation
+
+Einstein's special relativity relates energy, mass, and velocity through the Lorentz factor:
+
+$$
+E = \gamma mc^2, \qquad \gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}}
+$$ {#eq-relativistic-energy}
+
+In @eq-relativistic-energy, `v` is the object's velocity and `c` is the speed of light.
+
+## Example Attached Image
+
+The attached image in @fig-attached-placeholder shows how to include a reusable project attachment with a figure label and reference.
+
+![Example attached placeholder image](./Attachments/20260626-131820-placeholder.png){#fig-attached-placeholder fig-alt="Placeholder image used as an example attachment."}
+
+
+# Progress Reports
+*(weekly or byweekly)*
+
+- [2026-06-26](./ProgressReports/20260626.qmd) --- Example progress report

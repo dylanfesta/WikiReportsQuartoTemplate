@@ -1,0 +1,2 @@
+# Treat every project attachment as a Git LFS object.
+Attachments/** filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,54 @@
+# Generated Quarto files
+.quarto/
+/.quarto/
+**/*.quarto_ipynb
+
+# Published site
+_site/
+
+# Rendered/compiled document artifacts
+_freeze/
+*_files/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Cache
+*.cache
+.cache/
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
