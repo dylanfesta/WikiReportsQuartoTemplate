@@ -230,6 +230,8 @@ By @thm-pythagorean, we know...
 
 Available theorem types: `thm`, `lem`, `cor`, `prp`, `cnj`, `def`, `exm`, `exr`.
 
+Since Quarto 1.11, `proof`, `remark`, and `solution` blocks in Typst output render with the same frames as theorems and support cross-referencing and the `style` attribute.
+
 ## Code Listings
 
 ````markdown
@@ -303,9 +305,9 @@ lang: de
 crossref:
   fig-title: "Abbildung"
   tbl-title: "Tabelle"
+  lof-title: "Abbildungsverzeichnis"   # List of figures (PDF & Typst 1.11+)
+  lot-title: "Tabellenverzeichnis"     # List of tables (PDF & Typst 1.11+)
 ```
-
-For bookdown migration details, see [conversion-bookdown.md](conversion-bookdown.md).
 
 ## Resources
 

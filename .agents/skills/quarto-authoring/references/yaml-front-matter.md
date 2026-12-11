@@ -150,6 +150,25 @@ format:
     mainfont: "Georgia"
 ```
 
+### Accessibility Checks (`axe`)
+
+Quarto bundles `axe-core` offline (Quarto 1.10+) for built-in HTML accessibility checks. Scope checks by WCAG level or toggle best-practice rules:
+
+```yaml
+format:
+  html:
+    axe:
+      output: document        # document | console | json
+      standard: wcag21aa      # e.g., wcag2a, wcag2aa, wcag21aa, wcag22aa
+      best-practice: true
+```
+
+> **Custom themes (Quarto 1.11+):** Quarto uses its own high-visibility focus-ring variables instead of Bootstrap's `$focus-ring-color`, `$focus-ring-box-shadow`, `$btn-focus-width`, or `$btn-focus-box-shadow`.
+
+### Open Graph & Twitter Cards (Quarto 1.11+)
+
+Page-level `open-graph` and `twitter-card` options in document front matter or `_metadata.yml` are strictly validated — unknown keys raise an error instead of being silently ignored.
+
 ### Themes
 
 ```yaml
@@ -193,6 +212,22 @@ format:
       - file: before.tex
     keep-tex: true
 ```
+
+## Typst Format Options
+
+```yaml
+format:
+  typst:
+    toc: true
+    lof: true          # List of figures (Quarto 1.11+)
+    lot: true          # List of tables (Quarto 1.11+)
+    number-sections: true
+    margin:
+      x: 2cm
+      y: 2cm
+```
+
+List titles follow `lang` and can be customized with `crossref: lof-title` and `crossref: lot-title`.
 
 ## Word (DOCX) Options
 
@@ -410,6 +445,8 @@ format:
   html:
     theme: cosmo
 ```
+
+Since Quarto 1.11, shared metadata from project, directory, and metadata files merges cleanly with document-level values (including inherited lists such as `keywords`) before reaching Pandoc templates and Lua filters.
 
 ## Compute Engine
 

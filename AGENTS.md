@@ -2,7 +2,7 @@
 
 This repository is a general Quarto website template for scientific project reports.
 
-- Use Markdown and Quarto website conventions. Refer to the `quarto-authoring` skill for Quarto-specific syntax and project structure.
+- Use Markdown and Quarto website conventions. Refer to the `quarto-authoring`, `brand-yml`, and `alt-text` skills for Quarto syntax, branding, and figure accessibility, and `github-setup` for GitHub Pages deployment.
 - Keep template guidance short, broad, and reusable across projects.
 - After changing files, run `quarto render` to regenerate the HTML website.
 

@@ -267,14 +267,26 @@ For complex diagrams, use external files:
 
 ### Accessibility
 
-Add alt text:
+Add alt text with `fig-alt` (since Quarto 1.11, `fig-alt` is honored for both Mermaid and Graphviz diagrams across HTML, RevealJS, DOCX, and Typst output while preserving visible captions):
 
 ````markdown
 ```{mermaid}
-%%| fig-alt: "Flowchart showing three sequential steps."
+%%| fig-cap: "Three-step pipeline."
+%%| fig-alt: "Flowchart showing three sequential steps from A to B to C."
 
 flowchart LR
   A --> B --> C
+```
+````
+
+````markdown
+```{dot}
+//| fig-cap: "Simple directed graph."
+//| fig-alt: "Directed graph connecting node A to B and B to C."
+
+digraph {
+  A -> B -> C;
+}
 ```
 ````
 

@@ -14,6 +14,8 @@ Quarto provides comprehensive support for figures including sizing, layout, subf
 
 When `lightbox: true` is set in the YAML header, all images automatically get lightbox functionality.
 
+> **Project attachments:** In this template, store static images and other attachments in `Attachments/` with timestamped filenames (`YYYYMMDD[-HHMMSS]-original-filename.ext`). See the `add-attachments` skill ([`.agents/skills/image-attachments/SKILL.md`](../../image-attachments/SKILL.md)) for the attachment workflow and relative-path conventions.
+
 ### With Attributes
 
 ```markdown
@@ -66,7 +68,7 @@ Multiple units supported:
 ![Caption](image.png){fig-alt="Detailed description for screen readers"}
 ```
 
-Alt text differs from caption - it describes the image content for accessibility.
+Alt text differs from caption - it describes the image content for accessibility. Since Quarto 1.11, `fig-alt` is also honored in `docx` output as Word alternative text for both static and computational figures (leaving visible captions unchanged). See the `alt-text` skill ([`.agents/skills/alt-text/SKILL.md`](../../alt-text/SKILL.md)) for guidelines on writing effective chart and figure alt text.
 
 ## Computational Figures
 

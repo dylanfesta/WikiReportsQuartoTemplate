@@ -90,7 +90,7 @@ Inline code syntax differs by engine:
 | jupyter | Not supported natively in `.qmd`; use cell output instead |
 | julia   | Not supported natively in `.qmd`; use cell output instead |
 
-### Caching
+### Caching & Notebooks
 
 Both knitr and jupyter engines support cell-level caching with `cache: true`.
 For project-level freeze (skip re-execution when source is unchanged):
@@ -99,6 +99,8 @@ For project-level freeze (skip re-execution when source is unchanged):
 execute:
   freeze: auto
 ```
+
+For the `julia` engine (Quarto 1.11+), `keep-ipynb: true` is supported to save the executed notebook alongside the `.qmd` source.
 
 ## Engine Extensions (Quarto 1.9+)
 
